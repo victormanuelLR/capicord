@@ -1,0 +1,7 @@
+{
+    "active": "Active",
+    "inactive": "Inactive",
+    "pending": "Pending",
+    "banned": "Banned",
+    "suspended": "Suspended"
+}
